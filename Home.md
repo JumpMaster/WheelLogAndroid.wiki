@@ -11,6 +11,7 @@ Log location
 
 Pages
 Android App overview
+-Notification
 -Page 1 (GUI)
 --Change max arc speed in settings
 -Page 2 (Text)
