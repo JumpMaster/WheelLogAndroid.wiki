@@ -1,6 +1,6 @@
 # Wheels
 ***
-WheelLog support KingSong and Gotway wheels using the Bluetooth LE protocol.  Below is a list of currently known working wheels.
+WheelLog supports KingSong and Gotway wheels using the Bluetooth LE protocol.  Below is a list of currently known working wheels.
 
 ## KingSong
 * KS14C (after October 2015)
@@ -13,7 +13,7 @@ WheelLog support KingSong and Gotway wheels using the Bluetooth LE protocol.  Be
 
 # Phones
 ***
-WheelLog is supported on any Android device running Android 4.3 Jellybean.  The app cannot be used on previous versions as support for Bluetooth LE was only added in 4.3.
+WheelLog is supported on any Android device running Android 4.3 Jellybean and higher.  The app cannot be used on previous versions as support for Bluetooth LE was only added in 4.3.
 
 # Watches
 ***
