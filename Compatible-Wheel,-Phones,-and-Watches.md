@@ -9,11 +9,13 @@ WheelLog supports KingSong and Gotway wheels using the Bluetooth LE protocol.  B
 
 ## Gotway
 * MCM
+* MSuper V3
 
 
 # Phones
 ***
 WheelLog is supported on any Android device running Android 4.3 Jellybean and higher.  The app cannot be used on previous versions as support for Bluetooth LE was only added in 4.3.
+
 
 # Watches
 ***
