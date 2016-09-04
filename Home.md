@@ -1,6 +1,6 @@
 Welcome to the WheelLogAndroid wiki!
 
-* [[Compatible Wheel, Phones, and Watches|Compatible-Wheel,-Phones,-and-Watches]]
+* [[Compatible Wheels, Phones, and Watches|Compatible-Wheels,-Phones,-and-Watches]]
 
 A quick outline of what I want this Wiki to contain.
 
