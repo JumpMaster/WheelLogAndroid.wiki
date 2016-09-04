@@ -21,6 +21,7 @@ Android App overview
 -Page 3 (Chart)
 --Pinch to zoom
 --scrolling
+
 Compatibility
 -Android OS (API 18)
 -Pebbles
